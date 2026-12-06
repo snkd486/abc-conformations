@@ -14,10 +14,9 @@ small pilot subset of BigSolDB 2.2 (Zenodo record 22648301).
 - `output/FINAL_gaseous_pilot_20261206_203417/` — 23 optimized conformers (XYZ)
   for 10 solutes.
 
-The large dataset (`data/BigSolDBv2.2.csv`) and the Miniforge installer are
-excluded from this repository. Download the dataset from Zenodo record 22648301.
-
 ## Setup
+
+Create the environment from the repository root:
 
 ```bash
 conda env create -f environment.yml
@@ -30,15 +29,35 @@ On Windows the xTB Python API needs the environment's `Library/bin` on `PATH`:
 set PATH=%CONDA_PREFIX%\Library\bin;%PATH%
 ```
 
+## Get the dataset
+
+The 24 MB dataset is **not included** in this repository. Download
+`BigSolDBv2.2.csv` from Zenodo record 22648301
+(https://zenodo.org/records/22648301) and place it at `data/BigSolDBv2.2.csv`
+relative to the repository root. The batch script uses this path by default;
+you can also pass another location with `--dataset`.
+
 ## Run a pilot batch
+
+From the repository root:
 
 ```bash
 python bees_edited/run_multiple_3.py \
-  --dataset D:/bishe/data/BigSolDBv2.2.csv \
-  --output_root D:/bishe/output \
   --n-molecules 10 --n-confs 3 \
   --global-iterations 2 --local-iterations 2 \
   --max-cycle-time 75
+```
+
+This writes results to `output/` and a summary to `output/conformer_summary.csv`.
+Both paths are relative to the repository root and can be overridden with
+`--output_root`.
+
+To run a single molecule from a SMILES string (no dataset needed):
+
+```bash
+python bees_edited/Run_3.py smiles 'CCO' \
+  --n_confs 3 --global_iterations 2 --local_iterations 2 \
+  --max_cycle_time 75
 ```
 
 Each conformer is optimized with GFN2-xTB. The summary CSV lists the number of
