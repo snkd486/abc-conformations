@@ -1,0 +1,16 @@
+name: abc_conformations
+channels:
+  - conda-forge
+dependencies:
+  - openbabel
+  - xtb
+  - pandas
+  - scipy
+  - ase
+  - numpy=1.26
+  - pyscf
+  - rdkit
+  - rmsd
+  - python=3.10
+  - geometric
+  - xtb-python

@@ -1,0 +1,11 @@
+smiles,name,status,n_conformers,ensemble_dir,log,elapsed_s
+O=[N+]([O-])c1cccc2ccccc12,O=[N+]([O-])c1cccc2ccccc12,ok,3,D:\bishe\output\FINAL_gaseous_pilot_20261206_203417\O=[N+]([O-])c1cccc2ccccc12\ENSEMBLE,D:\bishe\output\runner_logs\01_O=[N+]([O-])c1cccc2ccccc12.log,8.9
+CC(=O)Nc1ccc(O)cc1,CC(=O)Nc1ccc(O)cc1,ok,3,D:\bishe\output\FINAL_gaseous_pilot_20261206_203417\CC(=O)Nc1ccc(O)cc1\ENSEMBLE,D:\bishe\output\runner_logs\02_CC(=O)Nc1ccc(O)cc1.log,9.7
+O=[N+]([O-])N1CC([N+](=O)[O-])([N+](=O)[O-])C1,O=[N+]([O-])N1CC([N+](=O)[O-])([N+](=O)[O-])C1,ok,3,D:\bishe\output\FINAL_gaseous_pilot_20261206_203417\O=[N+]([O-])N1CC([N+](=O)[O-])([N+](=O)[O-])C1\ENSEMBLE,D:\bishe\output\runner_logs\03_O=[N+]([O-])N1CC([N+](=O)[O-])([N+](=O)[O-])C1.log,13.1
+CN1C(C(=O)Nc2ccccn2)=C(O)c2sc(Cl)cc2S1(=O)=O,CN1C(C(=O)Nc2ccccn2)=C(O)c2sc(Cl)cc2S1(=O)=O,ok,1,D:\bishe\output\FINAL_gaseous_pilot_20261206_203417\CN1C(C(=O)Nc2ccccn2)=C(O)c2sc(Cl)cc2S1(=O)=O\ENSEMBLE,D:\bishe\output\runner_logs\04_CN1C(C(=O)Nc2ccccn2)=C(O)c2sc(Cl)cc2S1(=O)=O.log,73.8
+CC(C)=CCOc1c2ccoc2cc2oc(=O)ccc12,CC(C)=CCOc1c2ccoc2cc2oc(=O)ccc12,ok,2,D:\bishe\output\FINAL_gaseous_pilot_20261206_203417\CC(C)=CCOc1c2ccoc2cc2oc(=O)ccc12\ENSEMBLE,D:\bishe\output\runner_logs\05_CC(C)=CCOc1c2ccoc2cc2oc(=O)ccc12.log,37.4
+O=C(O)CCC(=O)O,O=C(O)CCC(=O)O,ok,3,D:\bishe\output\FINAL_gaseous_pilot_20261206_203417\O=C(O)CCC(=O)O\ENSEMBLE,D:\bishe\output\runner_logs\06_O=C(O)CCC(=O)O.log,11.0
+CC(=O)C1=C(O)C=C2Oc3c(C(C)=O)c(O)c(C)c(O)c3[C@]2(C)C1=O,CC(=O)C1=C(O)C=C2Oc3c(C(C)=O)c(O)c(C)c(O)c3[C@]2(C)C1=O,ok,1,D:\bishe\output\FINAL_gaseous_pilot_20261206_203417\CC(=O)C1=C(O)C=C2Oc3c(C(C)=O)c(O)c(C)c(O)c3[C@]2(C)C1=O\ENSEMBLE,D:\bishe\output\runner_logs\07_CC(=O)C1=C(O)C=C2Oc3c(C(C)=O)c(O)c(C)c(O)c3[C@]2(C)C1=O.log,43.3
+CC(=O)NCC(=O)O,CC(=O)NCC(=O)O,ok,3,D:\bishe\output\FINAL_gaseous_pilot_20261206_203417\CC(=O)NCC(=O)O\ENSEMBLE,D:\bishe\output\runner_logs\08_CC(=O)NCC(=O)O.log,13.2
+O=C(O)[C@H](O)[C@@H](O)C(=O)O,O=C(O)[C@H](O)[C@@H](O)C(=O)O,ok,1,D:\bishe\output\FINAL_gaseous_pilot_20261206_203417\O=C(O)[C@H](O)[C@@H](O)C(=O)O\ENSEMBLE,D:\bishe\output\runner_logs\09_O=C(O)[C@H](O)[C@@H](O)C(=O)O.log,13.0
+CC(=O)CCc1ccc(O)cc1,CC(=O)CCc1ccc(O)cc1,ok,3,D:\bishe\output\FINAL_gaseous_pilot_20261206_203417\CC(=O)CCc1ccc(O)cc1\ENSEMBLE,D:\bishe\output\runner_logs\10_CC(=O)CCc1ccc(O)cc1.log,11.8

@@ -1,0 +1,35 @@
+# Conda environment & installers (never commit)
+miniforge3/
+tools/
+*.exe
+
+# Large dataset — download from Zenodo record 22648301 instead
+data/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Transient quantum-chemistry scratch files
+xtbrestart
+xtbtopo.mol
+charges
+wbo
+*.traj
+runner_logs/
+*.log
+
+# WorkBuddy session data
+.workbuddy/
+
+# Keep only ENSEMBLE conformers and summary.csv from output; drop search intermediates
+output/**/LOGS/
+output/**/BEES/
+output/**/PICKLE/
+
+# Failed first pilot run and smoke-test output
+output_smoke/
+output/FINAL_gaseous_pilot_20261206_203246/
+
+# One-off diagnostic files
+mf_release.json
