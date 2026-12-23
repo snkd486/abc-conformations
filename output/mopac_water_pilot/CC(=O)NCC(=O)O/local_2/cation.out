@@ -1,0 +1,323 @@
+ *******************************************************************************
+ **                                                                           **
+ **                              MOPAC v23.2.5                                **
+ **                                                                           **
+ *******************************************************************************
+ ** MOPAC's Digital Object Identifier: https://doi.org/10.5281/zenodo.6511958 **
+ **                                                                           **
+ ** Please cite the open-source release paper for use of this MOPAC version:  **
+ ** J. E. Moussa and J. J. P. Stewart (2026)                                  **
+ ** MOPAC: An open-source semiempirical molecular orbital program             **
+ ** J. Open Source Softw., 11(119), 8025, https://doi.org/10.21105/joss.08025 **
+ *******************************************************************************
+
+                              PM7 CALCULATION RESULTS
+
+ *******************************************************************************
+ *  CALCULATION DONE: (MAX THREADS = 1)              Thu Dec 24 01:12:23 2026  *
+ *  PM7        - The PM7 Hamiltonian to be used
+ *
+ *
+ *
+ *                 CHARGE ON SYSTEM = +1
+ *
+ *
+ *
+ *  EPS=78.4   - USE ANDREAS KLAMT'S COSMO IMPLICIT SOLVATION MODEL
+ *  T=         - A TIME OF 172800.0 SECONDS REQUESTED
+ *  DUMP=N     - RESTART FILE WRITTEN EVERY 7200.0 SECONDS REQUESTED
+ *******************************************************************************
+PM7 EPS=78.4 CHARGE=+1
+
+ CC(=O)NCC(=O)O | cation
+   ATOM   CHEMICAL          X               Y               Z
+  NUMBER   SYMBOL      (ANGSTROMS)     (ANGSTROMS)     (ANGSTROMS)
+ 
+     1       C         -2.45361461  *   0.18738122  *   0.23738058  *
+     2       C         -0.99733556  *  -0.11000689  *   0.50827435  *
+     3       O         -0.48518197  *  -0.07450591  *   1.60306484  *
+     4       N         -0.27948658  *  -0.38842983  *  -0.62052054  *
+     5       C          1.04443289  *  -0.93537993  *  -0.49449426  *
+     6       C          1.02689697  *  -2.44632814  *  -0.31364319  *
+     7       O          0.03824475  *  -3.11292429  *  -0.18770717  *
+     8       O          2.26638502  *  -2.94355084  *  -0.31768680  *
+     9       H         -2.95617855  *  -0.73719907  *  -0.04292060  *
+    10       H         -2.55812923  *   0.91244235  *  -0.56755315  *
+    11       H         -2.91644811  *   0.57370396  *   1.14051474  *
+    12       H         -0.77882329  *  -0.56724733  *  -1.47762943  *
+    13       H          1.66511008  *  -0.68221359  *  -1.35710000  *
+    14       H          1.48294514  *  -0.49820546  *   0.40998504  *
+    15       H          2.26033005  *  -3.90428826  *  -0.19131340  *
+ 
+
+
+          CARTESIAN COORDINATES 
+
+    NO.       ATOM           X           Y           Z
+
+     1         C         -2.4536      0.1874      0.2374
+     2         C         -0.9973     -0.1100      0.5083
+     3         O         -0.4852     -0.0745      1.6031
+     4         N         -0.2795     -0.3884     -0.6205
+     5         C          1.0444     -0.9354     -0.4945
+     6         C          1.0269     -2.4463     -0.3136
+     7         O          0.0382     -3.1129     -0.1877
+     8         O          2.2664     -2.9436     -0.3177
+     9         H         -2.9562     -0.7372     -0.0429
+    10         H         -2.5581      0.9124     -0.5676
+    11         H         -2.9164      0.5737      1.1405
+    12         H         -0.7788     -0.5672     -1.4776
+    13         H          1.6651     -0.6822     -1.3571
+    14         H          1.4829     -0.4982      0.4100
+    15         H          2.2603     -3.9043     -0.1913
+
+ General Reference for PM7:
+ "Optimization of Parameters for Semiempirical Methods VI: More Modifications to the 
+ NDDO Approximations and Re-optimization of Parameters", J. J. P. Stewart, J. Mol. Mod., 1:32, 19 (2013)
+ https://link.springer.com/article/10.1007/s00894-012-1667-x
+
+           Empirical Formula: C4 H7 N O3  =    15 atoms
+
+
+
+      MOLECULAR POINT GROUP   :   C1  
+
+
+          UHF CALCULATION, NO. OF ALPHA ELECTRONS =   23
+                           NO. OF BETA  ELECTRONS =   22
+
+          Geometry optimization using EF
+
+          DIAGONAL MATRIX USED AS START HESSIAN
+
+ CYCLE:     1 TIME:   0.042 TIME LEFT:  2.00D  GRAD.:   156.546 HEAT:  14.25987
+ CYCLE:     2 TIME:   0.016 TIME LEFT:  2.00D  GRAD.:   183.680 HEAT:  10.57757
+ CYCLE:     3 TIME:   0.035 TIME LEFT:  2.00D  GRAD.:    98.461 HEAT:  6.747826
+ CYCLE:     4 TIME:   0.011 TIME LEFT:  2.00D  GRAD.:    35.816 HEAT:  3.632381
+ CYCLE:     5 TIME:   0.021 TIME LEFT:  2.00D  GRAD.:    31.147 HEAT:  2.878745
+ CYCLE:     6 TIME:   0.011 TIME LEFT:  2.00D  GRAD.:    39.343 HEAT:  1.963556
+ CYCLE:     7 TIME:   0.021 TIME LEFT:  2.00D  GRAD.:    19.828 HEAT:  1.931302
+ CYCLE:     8 TIME:   0.010 TIME LEFT:  2.00D  GRAD.:    22.168 HEAT:  1.651231
+ CYCLE:     9 TIME:   0.010 TIME LEFT:  2.00D  GRAD.:    15.643 HEAT:  1.626512
+ CYCLE:    10 TIME:   0.009 TIME LEFT:  2.00D  GRAD.:    19.782 HEAT:  1.622675
+ CYCLE:    11 TIME:   0.009 TIME LEFT:  2.00D  GRAD.:    17.603 HEAT:  1.408391
+ CYCLE:    12 TIME:   0.010 TIME LEFT:  2.00D  GRAD.:    10.102 HEAT:  1.249494
+ CYCLE:    13 TIME:   0.009 TIME LEFT:  2.00D  GRAD.:    11.375 HEAT:  1.238252
+ CYCLE:    14 TIME:   0.009 TIME LEFT:  2.00D  GRAD.:    12.235 HEAT:  1.158669
+ CYCLE:    15 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     7.111 HEAT:  1.083549
+ CYCLE:    16 TIME:   0.010 TIME LEFT:  2.00D  GRAD.:     5.220 HEAT:  1.028271
+ CYCLE:    17 TIME:   0.009 TIME LEFT:  2.00D  GRAD.:     4.580 HEAT: 0.9829386
+ CYCLE:    18 TIME:   0.010 TIME LEFT:  2.00D  GRAD.:     3.157 HEAT: 0.9488516
+ CYCLE:    19 TIME:   0.010 TIME LEFT:  2.00D  GRAD.:     2.398 HEAT: 0.9521490
+ CYCLE:    20 TIME:   0.010 TIME LEFT:  2.00D  GRAD.:     2.165 HEAT: 0.8817316
+ CYCLE:    21 TIME:   0.009 TIME LEFT:  2.00D  GRAD.:     1.960 HEAT: 0.8862560
+ CYCLE:    22 TIME:   0.011 TIME LEFT:  2.00D  GRAD.:     2.015 HEAT: 0.8652351
+ CYCLE:    23 TIME:   0.011 TIME LEFT:  2.00D  GRAD.:     2.168 HEAT: 0.8415888
+ CYCLE:    24 TIME:   0.010 TIME LEFT:  2.00D  GRAD.:     1.732 HEAT: 0.8498000
+ CYCLE:    25 TIME:   0.011 TIME LEFT:  2.00D  GRAD.:     1.445 HEAT: 0.8553333
+ CYCLE:    26 TIME:   0.013 TIME LEFT:  2.00D  GRAD.:     1.756 HEAT: 0.8303705
+ CYCLE:    27 TIME:   0.010 TIME LEFT:  2.00D  GRAD.:     1.398 HEAT: 0.8203361
+ CYCLE:    28 TIME:   0.009 TIME LEFT:  2.00D  GRAD.:     1.207 HEAT: 0.8178337
+ CYCLE:    29 TIME:   0.011 TIME LEFT:  2.00D  GRAD.:     2.125 HEAT: 0.8224465
+ CYCLE:    30 TIME:   0.010 TIME LEFT:  2.00D  GRAD.:     2.407 HEAT: 0.8211638
+ CYCLE:    31 TIME:   0.012 TIME LEFT:  2.00D  GRAD.:     6.414 HEAT: 0.6900067
+ CYCLE:    32 TIME:   0.021 TIME LEFT:  2.00D  GRAD.:     2.952 HEAT: 0.6729486
+ CYCLE:    33 TIME:   0.027 TIME LEFT:  2.00D  GRAD.:     2.355 HEAT: 0.6670968
+ CYCLE:    34 TIME:   0.019 TIME LEFT:  2.00D  GRAD.:     2.027 HEAT: 0.6654248
+ CYCLE:    35 TIME:   0.019 TIME LEFT:  2.00D  GRAD.:     1.603 HEAT: 0.6590583
+ CYCLE:    36 TIME:   0.086 TIME LEFT:  2.00D  GRAD.:     1.461 HEAT: 0.6585255
+
+     TRUST RADIUS NOW LESS THAN  0.00010 OPTIMIZATION TERMINATING
+      THE GEOMETRY MAY NOT BE COMPLETELY OPTIMIZED
+      (TO CONTINUE, ADD 'LET DDMIN=0.0' TO THE KEYWORD LINE)
+
+ -------------------------------------------------------------------------------
+ PM7 EPS=78.4 CHARGE=+1
+
+ CC(=O)NCC(=O)O | cation
+
+
+     GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF).     
+     SCF FIELD WAS ACHIEVED                                   
+
+
+                              PM7 CALCULATION
+                                                       MOPAC v23.2.5 Windows
+                                                       Thu Dec 24 01:12:24 2026
+
+
+
+
+          FINAL HEAT OF FORMATION =          0.65853 KCAL/MOL =       2.75527 KJ/MOL
+          VAN DER WAALS AREA      =        148.82 SQUARE ANGSTROMS
+
+
+
+          DIELECTRIC ENERGY       =         -3.19444 EV
+          COSMO AREA              =        148.82 SQUARE ANGSTROMS
+          COSMO VOLUME            =        139.12 CUBIC ANGSTROMS
+
+          GRADIENT NORM           =          1.46060          =       0.37713 PER ATOM
+          IONIZATION POTENTIAL    =         12.110623 EV
+          ALPHA SOMO LUMO (EV)    =        -12.111 -0.641
+          BETA  SOMO LUMO (EV)    =        -12.320 -3.545
+          NO. OF ALPHA ELECTRONS  =         23
+          NO. OF BETA  ELECTRONS  =         22
+          MOLECULAR WEIGHT        =        117.1042         POINT GROUP:  C1  
+
+          MOLECULAR DIMENSIONS (Angstroms)
+
+            Atom       Atom       Distance
+            H    15    H    11     7.20648
+            H    14    H     9     3.29150
+            H    12    O     3     2.84780
+
+
+          SCF CALCULATIONS        =         65
+ 
+          WALL-CLOCK TIME         =      0.682 SECONDS
+          COMPUTATION TIME        =      0.531 SECONDS
+
+
+
+
+   ATOM   CHEMICAL          X               Y               Z
+  NUMBER   SYMBOL      (ANGSTROMS)     (ANGSTROMS)     (ANGSTROMS)
+ 
+     1       C         -2.47369276  *   0.25997183  *   0.24784570  *
+     2       C         -1.08550333  *  -0.08925636  *   0.54963886  *
+     3       O         -0.49945644  *  -0.14601552  *   1.59176203  *
+     4       N         -0.28192227  *  -0.46048518  *  -0.64562182  *
+     5       C          1.03752861  *  -0.96458615  *  -0.49611382  *
+     6       C          1.04209835  *  -2.47735184  *  -0.29983933  *
+     7       O          0.07653372  *  -3.16399089  *  -0.09202399  *
+     8       O          2.29725688  *  -2.91606811  *  -0.37692297  *
+     9       H         -3.07114771  *  -0.61292631  *  -0.09792253  *
+    10       H         -2.57658476  *   1.02910191  *  -0.54590821  *
+    11       H         -3.00589108  *   0.65645188  *   1.13872126  *
+    12       H         -0.67317504  *  -0.33890789  *  -1.58949889  *
+    13       H          1.68240653  *  -0.70057065  *  -1.39643066  *
+    14       H          1.57666695  *  -0.49160051  *   0.38904412  *
+    15       H          2.40196322  *  -3.91137324  *  -0.21160908  *
+
+                             CARTESIAN COORDINATES
+
+   1    C       -2.473692760     0.259971835     0.247845703
+   2    C       -1.085503327    -0.089256361     0.549638855
+   3    O       -0.499456443    -0.146015517     1.591762032
+   4    N       -0.281922272    -0.460485178    -0.645621817
+   5    C        1.037528607    -0.964586147    -0.496113821
+   6    C        1.042098346    -2.477351841    -0.299839334
+   7    O        0.076533719    -3.163990888    -0.092023992
+   8    O        2.297256882    -2.916068113    -0.376922973
+   9    H       -3.071147714    -0.612926307    -0.097922526
+  10    H       -2.576584758     1.029101913    -0.545908206
+  11    H       -3.005891075     0.656451883     1.138721258
+  12    H       -0.673175036    -0.338907890    -1.589498892
+  13    H        1.682406535    -0.700570652    -1.396430664
+  14    H        1.576666947    -0.491600508     0.389044124
+  15    H        2.401963218    -3.911373237    -0.211609084
+
+
+           Empirical Formula: C4 H7 N O3  =    15 atoms
+
+
+
+      MOLECULAR POINT GROUP   :   C1  
+
+
+          ALPHA EIGENVALUES  
+ -38.61749 -33.00767 -32.41928 -31.05976 -28.28904 -26.25616 -22.49349 -21.70625
+ -19.15973 -18.80797 -18.15881 -17.66589 -16.73108 -16.64540 -15.92128 -14.85829
+ -14.52848 -14.04851 -13.93900 -13.58839 -12.98180 -12.72226 -12.11062  -0.64135
+  -0.31222   0.02810   0.96551   1.82591   2.35781   2.60464   3.18214   3.60582
+   3.76607   4.51116   4.61987   4.70702   4.79141   4.98028   5.93938
+
+
+           BETA EIGENVALUES 
+ -36.82542 -32.66072 -32.31067 -31.00480 -28.17101 -26.00086 -22.22474 -21.38684
+ -18.90154 -18.51488 -17.75043 -17.34053 -16.65821 -16.43993 -15.82834 -14.49596
+ -14.40247 -13.88329 -13.84181 -12.97021 -12.51288 -12.31994  -3.54453  -0.21381
+   0.05024   0.23899   1.21155   2.12052   2.39242   2.79976   3.24595   3.64633
+   3.83903   4.56491   4.70142   4.78985   4.94285   5.01775   5.93834
+
+
+              NET ATOMIC CHARGES AND DIPOLE CONTRIBUTIONS
+
+  ATOM NO.   TYPE          CHARGE      No. of ELECS.   s-Pop       p-Pop       
+    1          C          -0.541524        4.5415     1.06178     3.47975
+    2          C           0.594679        3.4053     1.12403     2.28129
+    3          O          -0.373438        6.3734     1.87828     4.49516
+    4          N          -0.064914        5.0649     1.58177     3.48314
+    5          C          -0.293967        4.2940     1.08617     3.20780
+    6          C           0.707119        3.2929     1.09640     2.19648
+    7          O          -0.544671        6.5447     1.87441     4.67027
+    8          O          -0.528604        6.5286     1.83687     4.69173
+    9          H           0.236243        0.7638     0.76376
+   10          H           0.230816        0.7692     0.76918
+   11          H           0.230243        0.7698     0.76976
+   12          H           0.379394        0.6206     0.62061
+   13          H           0.272714        0.7273     0.72729
+   14          H           0.270641        0.7294     0.72936
+   15          H           0.425268        0.5747     0.57473
+ DIPOLE           X         Y         Z       TOTAL
+ POINT-CHG.    -1.561     5.254    -5.229     7.575
+ HYBRID         0.261    -0.455    -0.156     0.548
+ SUM           -1.300     4.798    -5.385     7.329
+
+
+          ATOMIC ORBITAL ELECTRON POPULATIONS
+
+     Atom    s        px        py        pz   
+    1  C   1.06178   1.00027   1.22892   1.25056
+    2  C   1.12403   0.85328   0.67658   0.75143
+    3  O   1.87828   1.67843   1.43917   1.37755
+    4  N   1.58177   1.13488   1.08880   1.25946
+    5  C   1.08617   0.90198   1.02499   1.28083
+    6  C   1.09640   0.74101   0.81044   0.64503
+    7  O   1.87441   1.46749   1.66011   1.54267
+    8  O   1.83687   1.38862   1.47808   1.82503
+    9  H   0.76376
+   10  H   0.76918
+   11  H   0.76976
+   12  H   0.62061
+   13  H   0.72729
+   14  H   0.72936
+   15  H   0.57473
+
+
+                    (SZ)    =    0.500000
+                    (S**2)  =    0.766484
+
+
+          ATOMIC ORBITAL SPIN POPULATIONS
+
+    Atom   Total    s     px     py     pz   
+         Atomic
+    1  C -0.0030 -0.001 -0.004  0.002  0.000
+    2  C -0.0958 -0.004 -0.018 -0.053 -0.020
+    3  O  0.0959  0.003 -0.001  0.101 -0.007
+    4  N  0.9813  0.043  0.159  0.729  0.051
+    5  C -0.0639 -0.009 -0.029 -0.018 -0.008
+    6  C  0.0612  0.022 -0.002  0.039  0.003
+    7  O  0.0150  0.000 -0.001  0.017 -0.001
+    8  O  0.0111  0.001  0.009  0.001 -0.000
+    9  H -0.0008 -0.001
+   10  H -0.0005 -0.000
+   11  H -0.0016 -0.002
+   12  H -0.0366 -0.037
+   13  H  0.0146  0.015
+   14  H  0.0199  0.020
+   15  H  0.0033  0.003
+
+ **********************
+ *                    *
+ * JOB ENDED NORMALLY *
+ *                    *
+ **********************
+
+
+
+ TOTAL JOB TIME:             0.69 SECONDS
+
+ == MOPAC DONE ==

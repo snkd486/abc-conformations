@@ -62,3 +62,25 @@ python bees_edited/Run_3.py smiles 'CCO' \
 
 Each conformer is optimized with GFN2-xTB. The summary CSV lists the number of
 retained conformers per molecule.
+
+## MOPAC calculations in water
+
+For every retained conformer, PM7 geometry optimizations are run in implicit
+water using MOPAC's COSMO solvation model (`EPS=78.4`) for three charge states:
+neutral (`CHARGE=0`), cation (`CHARGE=+1`), and anion (`CHARGE=-1`). Each state
+starts from the GFN2-xTB gas-phase conformer geometry and is optimized
+independently.
+
+Requires MOPAC 23 (`mopac.exe`) on `PATH` (or pass `--mopac`). From the
+repository root:
+
+```bash
+python bees_edited/run_mopac.py --workers 8
+```
+
+This writes `output/mopac_water_pilot/` with, for each molecule, conformer, and
+state, a `.mop` input, `.out` output, `.arc` archive, and `.xyz` final optimized
+geometry. `output/mopac_water_pilot/mopac_summary.csv` collects the parsed
+heats of formation, COSMO solvation energies/areas/volumes, dipole moments,
+orbital energies, convergence flags, and timings for all 69 jobs (10 molecules,
+23 conformers, 3 charge states).
